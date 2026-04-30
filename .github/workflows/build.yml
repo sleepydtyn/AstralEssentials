@@ -1,4 +1,4 @@
-name: Build ScriptedEssentials
+name: Build AstralEssentials
 
 on:
   push:
@@ -10,6 +10,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./NewPlugin
     
     steps:
     - name: Checkout repository
@@ -34,11 +37,12 @@ jobs:
     - name: Upload plugin JAR
       uses: actions/upload-artifact@v4
       with:
-        name: ScriptedEssentials
-        path: target/*.jar
+        name: AstralEssentials
+        path: NewPlugin/target/*.jar
         retention-days: 30
         
     - name: Check for common issues
+      working-directory: ./NewPlugin
       run: |
         echo "Checking for common plugin.yml issues..."
         if [ -f "src/main/resources/plugin.yml" ]; then
