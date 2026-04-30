@@ -1,0 +1,120 @@
+# AstralEssentials v2.0.1 Configuration
+# Experience the way of making content on another level
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# GENERAL SETTINGS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+prefix: "&bAstralEssentials &8» &r"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# NPC SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+npc:
+  max-npcs-per-player: 10
+  save-npcs-on-shutdown: true
+  nametag-view-distance: 32
+  default-skin: "Steve"
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# KIT SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+kit:
+  default-cooldown-seconds: 0
+  max-items-per-kit: 54
+  allow-randomization: true
+  randomization-tiers:
+    0: "Leather/Chain + Iron"
+    1: "Iron/Gold/Diamond"
+    2: "Diamond/Emerald"
+    3: "Diamond/Netherite"
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# VOICE CHAT
+# ═══════════════════════════════════════════════════════════════════════════════
+
+voicechat:
+  enabled: true
+  broadcast-mute-messages: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# DEATH SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+death:
+  default-mode: "vanilla" # spectate, kick, none, vanilla
+  custom-sounds-enabled: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# CHAT SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+chat:
+  clear-lines: 100
+  mute-broadcast-to-all: true
+  hide-system-messages-when-muted: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# CREATOR MODE
+# ═══════════════════════════════════════════════════════════════════════════════
+
+creator:
+  auto-save-inventories: true
+  snapshots-to-keep: 5
+  disable-chat-when-recording: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# TEAM SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+teams:
+  max-teams: 20
+  max-members-per-team: 50
+  default-friendly-fire: false
+  default-nametags-visible: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# WARP SYSTEM
+# ═══════════════════════════════════════════════════════════════════════════════
+
+warps:
+  max-warps: 100
+  teleport-delay-seconds: 0
+  particles-on-teleport: true
+  sound-on-teleport: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# ADMIN TOOLS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+admin:
+  vanish-on-join: false
+  server-lock-kick-message: "&cServer is currently locked. Try again later."
+  broadcast-prefix: "&6[BROADCAST]&r"
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# STASIS ROD
+# ═══════════════════════════════════════════════════════════════════════════════
+
+stasisrod:
+  allow-cross-world: true
+  particles-on-use: true
+  
+# ═══════════════════════════════════════════════════════════════════════════════
+# COMBAT TOOLS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+combat:
+  pot1-effects:
+    - FIRE_RESISTANCE:6000:0
+    - STRENGTH:6000:0
+    - SPEED:6000:0
+  pot2-effects:
+    - FIRE_RESISTANCE:12000:0
+    - STRENGTH:12000:1
+    - SPEED:12000:1
+    - REGENERATION:6000:0
+  max-totems-per-command: 64
+  max-heads-per-command: 36
