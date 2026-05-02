@@ -1,0 +1,365 @@
+name: ${project.name}
+version: ${project.version}
+main: com.astral.AstralEssentials
+api-version: '1.21'
+description: ${project.description}
+author: AstralTeam
+
+softdepend:
+  - ProtocolLib
+  - Citizens
+
+commands:
+  se:
+    description: Main AstralEssentials command
+    usage: /se <command>
+    permission: astral.admin
+  npc:
+    description: NPC management commands
+    usage: /npc <spawn|edit|remove|tphere|respawn|list|tab>
+    permission: astral.npc
+  seperm:
+    description: Permission management
+    usage: /seperm <grant|revoke|list|check> <player> [permission]
+    permission: astral.admin
+  featureperms:
+    description: Open feature permissions GUI
+    usage: /featureperms
+    permission: astral.admin
+  nick:
+    description: Nickname and skin commands
+    usage: |
+      /nick <name> - Set nickname
+      /nick off - Remove nickname
+      /nick random - Random username & skin
+      /nick skin <user> - Set nickname & skin together
+      /nick refresh - Refresh player entity
+      /nick check <player> - Check if player is nicked
+      /nick stats - Show nickname statistics
+      /nick clearhistory - Clear your nickname history
+    permission: astral.nick
+  nicklist:
+    description: List all active nicknames on server
+    usage: /nicklist
+    permission: astral.admin
+  skin:
+    description: Apply skins to players
+    usage: /skin <player> <skin>
+    permission: astral.skin
+  kit:
+    description: Kit management
+    usage: /kit <create|manage|setperm> [args]
+    permission: astral.kit
+  vcmute:
+    description: Voice chat management
+    usage: /vcmute <mute|unmute|allowspeak> <player>
+    permission: astral.voice
+  disablemsg:
+    description: Toggle private messages
+    usage: /disablemsg [player]
+    permission: astral.voice
+  ondeath:
+    description: Configure death behavior
+    usage: /ondeath <spectate|kick|none|sound>
+    permission: astral.death
+  itemmaker:
+    description: Open item creation GUI
+    usage: /itemmaker
+    permission: astral.item
+  repair:
+    description: Repair items
+    usage: /repair [all]
+    permission: astral.item
+  restock:
+    description: Restock items to max
+    usage: /restock
+    permission: astral.item
+  durability:
+    description: Modify item durability precisely
+    usage: |
+      /durability set <#> - Set exact durability
+      /durability add <#> - Add durability
+      /durability remove <#> - Remove durability
+    permission: astral.admin
+    aliases: [dura]
+  invsee:
+    description: View player inventory
+    usage: /invsee <player>
+    permission: astral.admin
+  recsession:
+    description: Recording session control
+    usage: /recsession <on|off>
+    permission: astral.creator
+  sudo:
+    description: Force player to run command
+    usage: /sudo <player> <command>
+    permission: astral.admin
+  inventory:
+    description: Inventory rollback
+    usage: /inventory rollback <player>
+    permission: astral.creator
+  gmc:
+    description: Creative mode shortcut
+    usage: /gmc [player]
+    permission: astral.gamemode
+  gms:
+    description: Survival mode shortcut
+    usage: /gms [player]
+    permission: astral.gamemode
+  gma:
+    description: Adventure mode shortcut
+    usage: /gma [player]
+    permission: astral.gamemode
+  gmsp:
+    description: Spectator mode shortcut
+    usage: /gmsp [player]
+    permission: astral.gamemode
+  fakedeath:
+    description: Send fake death message
+    usage: /fakedeath <victim> [killer]
+    permission: astral.chat
+  fakejoin:
+    description: Send fake join message
+    usage: /fakejoin <player>
+    permission: astral.chat
+  fakeleave:
+    description: Send fake leave message
+    usage: /fakeleave <player>
+    permission: astral.chat
+  clearchat:
+    description: Clear chat for everyone
+    usage: /clearchat
+    permission: astral.chat
+  clearchatself:
+    description: Clear your own chat only
+    usage: /clearchatself
+    permission: astral.chat
+  togglejoinmessages:
+    description: Hide/show join messages server-wide
+    usage: /togglejoinmessages <on|off>
+    permission: astral.admin
+  togglequitmessages:
+    description: Hide/show quit messages server-wide
+    usage: /togglequitmessages <on|off>
+    permission: astral.admin
+  deathmsgradius:
+    description: Limit death message visibility by distance
+    usage: |
+      /deathmsgradius <blocks> - Set radius
+      /deathmsgradius 0 - Entire world
+    permission: astral.admin
+  chatmute:
+    description: Toggle chat mute
+    usage: /chatmute <on|off>
+    permission: astral.chat
+  warp:
+    description: Warp system
+    usage: /warp [name|set|delete]
+    permission: astral.warp
+  top:
+    description: Teleport to surface
+    usage: /top
+    permission: astral.warp
+  worldtp:
+    description: Teleport to world spawn
+    usage: /worldtp <world>
+    permission: astral.warp
+  otp:
+    description: Teleport to offline player
+    usage: /otp <player>
+    permission: astral.admin
+  pot:
+    description: Apply combat potions
+    usage: /pot <1|2>
+    permission: astral.combat
+  pvp:
+    description: Toggle PvP
+    usage: /pvp <on|off>
+    permission: astral.combat
+  totem:
+    description: Give totems
+    usage: /totem [amount]
+    permission: astral.combat
+  randomhead:
+    description: Give random player heads
+    usage: /randomhead [amount]
+    permission: astral.combat
+  halfheart:
+    description: Prevent health from dropping below minimum
+    usage: |
+      /halfheart - Toggle protection
+      /halfheart min <1-20> - Set minimum HP
+      /halfheart <player> - Toggle for player
+      /halfheart list - Show protected players
+    permission: astral.player
+  keepinv:
+    description: Toggle keep inventory
+    usage: /keepinv
+    permission: astral.player
+  freeze:
+    description: Freeze player
+    usage: /freeze <player>
+    permission: astral.player
+  invis:
+    description: Toggle invisibility
+    usage: /invis [player]
+    permission: astral.player
+  heal:
+    description: Heal player
+    usage: /heal [player]
+    permission: astral.player
+  feed:
+    description: Feed player
+    usage: /feed [player]
+    permission: astral.player
+  health:
+    description: Modify player health precisely
+    usage: |
+      /health set <amount> [player] - Set exact health
+      /health add <amount> [player] - Add health
+      /health remove <amount> [player] - Remove health
+    permission: astral.admin
+  hunger:
+    description: Set hunger level precisely
+    usage: /hunger <0-20> [player]
+    permission: astral.admin
+  endersee:
+    description: View/edit player's ender chest
+    usage: /endersee <player>
+    permission: astral.admin
+  stasisrod:
+    description: Give stasis rod
+    usage: /stasisrod <x> <y> <z> [world]
+    permission: astral.stasis
+  team:
+    description: Team management
+    usage: /team <create|join|leave|add|friendlyfire|nametags|tabcolor>
+    permission: astral.team
+  vanish:
+    description: Toggle vanish
+    usage: /vanish
+    permission: astral.admin
+  serverlock:
+    description: Lock server to ops
+    usage: /serverlock <on|off>
+    permission: astral.admin
+  build:
+    description: Toggle build permission
+    usage: /build <on|off>
+    permission: astral.admin
+  break:
+    description: Toggle break permission
+    usage: /break <on|off>
+    permission: astral.admin
+  broadcast:
+    description: Broadcast message
+    usage: /broadcast <message>
+    permission: astral.admin
+    aliases: [bc]
+  autoclear:
+    description: Automatically clear all non-operator inventories & ender chests every 60 seconds
+    usage: |
+      /autoclear on - Enable auto-clear
+      /autoclear off - Disable auto-clear
+    permission: astral.admin
+  watch:
+    description: Watch player actions
+    usage: /watch <player>
+    permission: astral.admin
+  unwatch:
+    description: Stop watching player
+    usage: /unwatch <player>
+    permission: astral.admin
+  gen:
+    description: Generate structures
+    usage: /gen <shape> [radius]
+    permission: astral.generator
+  inspect:
+    description: Inspect block history
+    usage: /inspect [clear [days]]
+    permission: astral.inspect
+  weatherlock:
+    description: Lock weather
+    usage: /weatherlock <on|off> [clear|rain|storm]
+    permission: astral.world
+  timelock:
+    description: Lock time
+    usage: /timelock <on|off> [day|night|noon|midnight]
+    permission: astral.world
+  day:
+    description: Set time to day
+    usage: /day
+    permission: astral.world
+  night:
+    description: Set time to night
+    usage: /night
+    permission: astral.world
+  noon:
+    description: Set time to noon
+    usage: /noon
+    permission: astral.world
+  midnight:
+    description: Set time to midnight
+    usage: /midnight
+    permission: astral.world
+  chunkrestore:
+    description: Restore chunks to previous state using block logging
+    usage: |
+      /chunkrestore - Restore current chunk
+      /chunkrestore <x> <z> - Restore specific chunk
+      /chunkrestore here - Restore chunk at your location
+      /chunkrestore <player> - Restore chunks modified by player
+      /chunkrestore time <minutes> - Restore to state X minutes ago
+    permission: astral.admin
+    aliases: [chunkr, crestore]
+  worldborder:
+    description: Soft world borders
+    usage: /worldborder <set|remove|info>
+    permission: astral.world
+  history:
+    description: View player history
+    usage: /history <player> [info|warnings|notes]
+    permission: astral.history
+
+permissions:
+  astral.*:
+    description: All AstralEssentials permissions
+    default: op
+    children:
+      astral.admin: true
+      astral.npc: true
+      astral.permission: true
+      astral.nick: true
+      astral.skin: true
+      astral.kit: true
+      astral.voice: true
+      astral.death: true
+      astral.item: true
+      astral.creator: true
+      astral.chat: true
+      astral.warp: true
+      astral.combat: true
+      astral.player: true
+      astral.stasis: true
+      astral.team: true
+      astral.gamemode: true
+      astral.watch: true
+      astral.generator: true
+      astral.inspect: true
+      astral.world: true
+      astral.history: true
+  astral.world:
+    description: World management (weather, time, borders)
+    default: op
+  astral.history:
+    description: View player history
+    default: op
+  astral.watch:
+    description: Watch player commands
+    default: op
+  astral.generator:
+    description: Generator scripts
+    default: op
+  astral.inspect:
+    description: Block inspect
+    default: op
